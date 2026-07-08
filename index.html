@@ -1,136 +1,46 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="tr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>BlackCorpDev</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Black Corp | Next Gen Solutions</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
 </head>
+<body class="bg-[#0a0a0a] text-white">
 
-<body>
+    <nav class="max-w-6xl mx-auto px-8 py-10 flex justify-between items-center">
+        <span class="text-xl font-bold tracking-widest">BLACK CORP</span>
+        <div class="space-x-8 text-sm text-zinc-400">
+            <a href="#projects" class="hover:text-white transition">Projeler</a>
+            <a href="#" class="hover:text-white transition">Ekip</a>
+        </div>
+    </nav>
 
-<nav>
-    <div class="logo">BlackCorpDev</div>
-    <div class="links">
-        <a href="#about">About</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-    </div>
-</nav>
+    <header class="max-w-6xl mx-auto px-8 pt-20 pb-32">
+        <h1 class="text-7xl md:text-9xl font-extrabold tracking-tighter mb-8 leading-none">
+            Geleceği <br> <span class="text-zinc-600">Kodluyoruz.</span>
+        </h1>
+        <p class="text-zinc-400 text-xl max-w-lg mb-12">Black Corp, yüksek performanslı dijital çözümler üreten bir organizasyondur. Sınırları zorlayan projeler için buradayız.</p>
+        <a href="#projects" class="bg-white text-black px-10 py-4 rounded-full font-semibold hover:bg-zinc-200 transition">Projeleri İncele</a>
+    </header>
 
-
-<header class="hero">
-    <h1>BlackCorpDev</h1>
-    <p>
-        Software development organization creating
-        innovative tools, applications and digital solutions.
-    </p>
-
-    <a class="button" href="https://github.com/BlackCorpDev">
-        View GitHub
-    </a>
-</header>
-
-
-<section id="about">
-    <h2>About Us</h2>
-
-    <p>
-        BlackCorpDev focuses on software engineering,
-        automation, security research and open source projects.
-        We build, experiment and create.
-    </p>
-</section>
-
-
-<section id="projects">
-
-<h2>Projects</h2>
-
-<div class="cards">
-
-<div class="card">
-    <h3>APK Tools</h3>
-    <p>
-        Android applications and developer tools created
-        by BlackCorpDev.
-    </p>
-
-    <a href="#" class="project-link">
-        View Project →
-    </a>
-</div>
-
-
-<div class="card">
-    <h3>Downloader Systems</h3>
-    <p>
-        Automation tools and download management systems
-        designed for efficient workflows.
-    </p>
-
-    <a href="#" class="project-link">
-        View Project →
-    </a>
-</div>
-
-
-<div class="card">
-    <h3>CLI Tools</h3>
-    <p>
-        Command line utilities built for developers
-        and automation tasks.
-    </p>
-
-    <a href="#" class="project-link">
-        View Project →
-    </a>
-</div>
-
-
-<div class="card">
-    <h3>AI Experiments</h3>
-    <p>
-        Artificial intelligence projects and experimental
-        software solutions.
-    </p>
-
-    <a href="#" class="project-link">
-        View Project →
-    </a>
-</div>
-
-</div>
-
-</section>
-
-
-<div class="card">
-    <h3>Open Source</h3>
-    <p>
-        Community-focused software pr
-
-
-<section>
-<h2>Technology</h2>
-
-<div class="tech">
-    Python · Java · Kotlin · JavaScript · Linux · Git
-</div>
-
-</section>
-
-
-<footer id="contact">
-    <p>
-        © 2026 BlackCorpDev
-    </p>
-
-    <p>
-        GitHub Organization
-    </p>
-</footer>
-
+    <section id="projects" class="max-w-6xl mx-auto px-8 py-20">
+        <h2 class="text-3xl font-bold mb-12">Aktif Projeler</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="bg-zinc-900 p-8 rounded-3xl hover:bg-zinc-800 transition">
+                <h3 class="text-2xl font-semibold mb-2">Otomasyon Botları</h3>
+                <p class="text-zinc-400">Gelişmiş veri kazıma ve süreç otomasyonu sistemleri.</p>
+            </div>
+            <div class="bg-zinc-900 p-8 rounded-3xl hover:bg-zinc-800 transition">
+                <h3 class="text-2xl font-semibold mb-2">System Core</h3>
+                <p class="text-zinc-400">Black Corp'un merkez altyapı projeleri.</p>
+            </div>
+        </div>
+    </section>
 
 </body>
 </html>
