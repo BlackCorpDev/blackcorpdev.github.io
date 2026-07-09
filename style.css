@@ -1,0 +1,82 @@
+/* Black Corp Professional Stylesheet */
+
+/* Temel ayarlar */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #050505;
+    color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigasyon ve Linkler */
+a {
+    transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+    color: #ffffff !important;
+}
+
+/* Proje Kartları için Modern Tasarım */
+#project-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.card-hover {
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid #27272a; /* Zinc-800 */
+    background: linear-gradient(180deg, #18181b 0%, #09090b 100%);
+}
+
+.card-hover:hover {
+    transform: translateY(-8px);
+    border-color: #52525b; /* Zinc-600 */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+/* Ekip Bölümü Hover Efekti */
+.team-member {
+    transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+    transform: scale(1.05);
+}
+
+/* Form Tasarımı */
+input, textarea {
+    background: transparent !important;
+    border-bottom: 1px solid #3f3f46;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-bottom: 1px solid #ffffff;
+}
+
+/* Animasyonlar için sınıf */
+.fade-in {
+    animation: fadeIn 0.8s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+/* Responsive Geliştirmeler */
+@media (max-width: 768px) {
+    header {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+    h1 {
+        font-size: 3.5rem !important;
+    }
+}
