@@ -1,0 +1,5 @@
+[
+    { "title": "Otomasyon Core", "desc": "Veri kazıma ve süreç yönetimi." },
+    { "title": "Black Sentinel", "desc": "Sistem güvenliği ve analizi." },
+    { "title": "API Suite", "desc": "Yüksek performanslı API servisleri." }
+]
